@@ -1,0 +1,11 @@
+---
+layout: post
+title: "PokeVIO: 1-bit Deep Patch-based Fully Differentiable Visual-Inertial Odometry"
+date: 2026-12-08 11:27:10 +00:00
+image: /images/pokevio.png
+categories: research
+author: "Kaijie Yin"
+authors: "<strong>Kaijie Yin</strong>, Yuantai Zhang, Xingxing Zuo"
+venue: "Preprint"
+arxiv: https://arxiv.org/abs/2612.12970
+---
