@@ -8,4 +8,5 @@ author: "Kaijie Yin"
 authors: "<strong>Kaijie Yin</strong>, Yuantai Zhang, Xingxing Zuo"
 venue: "Preprint"
 arxiv: https://arxiv.org/abs/2612.12970
+website: https://kaijieyin.github.io/PokeVIO-page/
 ---

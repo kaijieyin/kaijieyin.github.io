@@ -15,7 +15,7 @@
   <!-- A valid icon at a new URL replaces any cached icon from the old template. -->
   <link rel="icon" type="image/png" sizes="256x256" href="{{ '/images/favicon-globe.png' | relative_url }}?v=3">
   <link rel="icon" type="image/svg+xml" sizes="any" href="{{ '/images/favicon-globe.svg' | relative_url }}?v=3">
-  <link rel="stylesheet" href="{{ '/style.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
   <link rel="canonical" href="{{ page.url | replace: 'index.html', '' | absolute_url }}">
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-E00L9PT3V9"></script>
